@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-26T06:37:33.485Z",
+  "generated_at": "2026-12-04T18:45:55.542Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -4746,6 +4746,58 @@
       "last_pushed_at": "2026-11-26T06:37:31.882Z",
       "language": "python",
       "lines": 459
+    },
+    "problem:1484": {
+      "kind": "problem",
+      "id": "1484",
+      "title": "Chebyshev Spectral Graph Filters",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1484",
+      "path": "problems/1484-chebyshev-spectral-graph-filters",
+      "first_solved_at": "2026-11-30T18:04:38.290Z",
+      "last_pushed_at": "2026-11-30T18:04:38.290Z",
+      "language": "python",
+      "lines": 132
+    },
+    "problem:1485": {
+      "kind": "problem",
+      "id": "1485",
+      "title": "Laplacian Positional Encodings",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1485",
+      "path": "problems/1485-laplacian-positional-encodings",
+      "first_solved_at": "2026-11-30T18:05:45.941Z",
+      "last_pushed_at": "2026-11-30T18:05:45.941Z",
+      "language": "python",
+      "lines": 75
+    },
+    "problem:1486": {
+      "kind": "problem",
+      "id": "1486",
+      "title": "TransE: Knowledge Graph Embeddings with a Margin Loss",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1486",
+      "path": "problems/1486-transe-knowledge-graph-embeddings-with-a-margin-loss",
+      "first_solved_at": "2026-11-30T18:07:49.225Z",
+      "last_pushed_at": "2026-11-30T18:07:49.225Z",
+      "language": "python",
+      "lines": 113
+    },
+    "problem:1454": {
+      "kind": "problem",
+      "id": "1454",
+      "title": "Ratio Metrics: Delta-Method Variance and the Unit of Analysis",
+      "difficulty": "hard",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/1454",
+      "path": "problems/1454-ratio-metrics-delta-method-variance-and-the-unit-of-analysis",
+      "first_solved_at": "2026-11-30T18:14:11.222Z",
+      "last_pushed_at": "2026-11-30T18:14:11.222Z",
+      "language": "python",
+      "lines": 74
     }
   }
 }

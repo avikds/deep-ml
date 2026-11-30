@@ -125,12 +125,12 @@
 
   /* ---------- hero ---------- */
   function renderHero(state) {
-    var total = state.catalog.length + CFG.totals.labs + CFG.totals.math;
+    var total = state.catalog.length + CFG.totals.labs + CFG.totals.math + CFG.totals.intuition;
     var pct = total ? (state.items.length / total) * 100 : 0;
     $("who").textContent = CFG.login;
     $("bignum").textContent = pct >= 10 ? pct.toFixed(0) : pct.toFixed(1);
     $("bigl1").textContent = "percent of Deep-ML solved";
-    $("bigl2").textContent = n(state.items.length) + " of " + n(total) + " problems, labs and math";
+    $("bigl2").textContent = n(state.items.length) + " of " + n(total) + " coding problems, labs, math and intuition questions";
 
     var first = state.days[0];
     $("lede").textContent = first
@@ -150,6 +150,8 @@
     var rail = [
       [n(byKind("problem")), "problems"],
       [n(byKind("lab")), "labs"],
+      [n(byKind("math")), "math"],
+      [n(byKind("intuition")), "intuition"],
       [n(hard), "hard solved"],
       [n(streak) + (streak === 1 ? " day" : " days"), "longest streak"],
       [lines ? n(lines) : String(state.days.length), lines ? "lines written" : "active days"]
@@ -218,11 +220,10 @@
     var list = upTo(state);
     var hard = list.filter(function (r) { return (r.difficulty || "").toLowerCase() === "hard"; }).length;
     var cells = $("rail").children;
-    if (cells.length >= 3) {
-      cells[0].children[0].textContent = n(list.filter(function (r) { return r.kind === "problem"; }).length);
-      cells[1].children[0].textContent = n(list.filter(function (r) { return r.kind === "lab"; }).length);
-      cells[2].children[0].textContent = n(hard);
-    }
+    ["problem", "lab", "math", "intuition"].forEach(function (kind, index) {
+      cells[index].children[0].textContent = n(list.filter(function (r) { return r.kind === kind; }).length);
+    });
+    cells[4].children[0].textContent = n(hard);
   }
 
   /* ---------- coverage map ---------- */
@@ -400,12 +401,12 @@
 
   /* ---------- labs and math ---------- */
   function renderLists(state) {
-    ["lab", "math"].forEach(function (kind) {
-      var el = $(kind + "s");
+    ["lab", "math", "intuition"].forEach(function (kind) {
+      var el = $(kind === "intuition" ? "intuition" : kind + "s");
       var list = state.items.filter(function (r) { return r.kind === kind; });
       if (!list.length) { el.parentElement.classList.add("gone"); return; }
       list.sort(function (a, b) { return a.title.localeCompare(b.title); });
-      $(kind + "count").textContent = n(list.length) + " of " + n(CFG.totals[kind + "s"] || list.length);
+      $(kind + "count").textContent = n(list.length) + " of " + n(CFG.totals[kind === "lab" ? "labs" : kind]);
       el.innerHTML = list.map(function (r) {
         var d = (r.difficulty || "unrated").toLowerCase();
         return '<li><a class="it" href="' + esc(state.repoTree + "/" + r.path) + '">' +

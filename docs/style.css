@@ -70,7 +70,7 @@ header.top { display: flex; align-items: center; justify-content: space-between;
 .big-meta .l2 { font-family: var(--mono); font-size: 12px; color: var(--ink-3); margin-top: 3px; }
 
 /* ---- Stat rail ---- */
-.rail { display: grid; grid-template-columns: repeat(5, 1fr); gap: 1px; background: var(--line);
+.rail { display: grid; grid-template-columns: repeat(auto-fit, minmax(112px, 1fr)); gap: 1px; background: var(--line);
   border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; margin: 36px 0 0; }
 .rail .cellstat { background: var(--panel); padding: 16px 18px; transition: background .15s ease; }
 .rail .cellstat:hover { background: var(--sunk); }

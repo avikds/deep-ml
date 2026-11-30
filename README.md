@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**370** solved · 261 problems · 77 labs · 32 math
+**374** solved · 265 problems · 77 labs · 32 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -99,6 +99,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Build a VQ-VAE from Scratch](https://www.deep-ml.com/problems/699) | hard | 2026-09-17 | [solution](problems/0699-build-a-vq-vae-from-scratch) |
 | [Causal and Padding Masks with scaled_dot_product_attention](https://www.deep-ml.com/problems/1346) | hard | 2026-11-05 | [solution](problems/1346-causal-and-padding-masks-with-scaled-dot-product-attention) |
 | [Certainty-Equivalence in TD Learning](https://www.deep-ml.com/problems/516) | hard | 2026-09-11 | [solution](problems/0516-certainty-equivalence-in-td-learning) |
+| [Chebyshev Spectral Graph Filters](https://www.deep-ml.com/problems/1484) | hard | 2026-11-30 | [solution](problems/1484-chebyshev-spectral-graph-filters) |
 | [Coefficient Standard Errors, t-Statistics and p-Values](https://www.deep-ml.com/problems/1360) | hard | 2026-11-14 | [solution](problems/1360-coefficient-standard-errors-t-statistics-and-p-values) |
 | [Cohort Retention: First Login and Consecutive-Day Logins](https://www.deep-ml.com/problems/1119) | hard | 2026-09-25 | [solution](problems/1119-cohort-retention-first-login-and-consecutive-day-logins) |
 | [Combine Correlated Alphas into Robust Weights](https://www.deep-ml.com/problems/1356) | hard | 2026-11-14 | [solution](problems/1356-combine-correlated-alphas-into-robust-weights) |
@@ -162,6 +163,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [IoU and Mean Average Precision for Object Detection](https://www.deep-ml.com/problems/1395) | hard | 2026-11-18 | [solution](problems/1395-iou-and-mean-average-precision-for-object-detection) |
 | [Job-Shop Scheduling with TD Learning](https://www.deep-ml.com/problems/622) | hard | 2026-09-16 | [solution](problems/0622-job-shop-scheduling-with-td-learning) |
 | [Kanerva Coding for High-Dimensional Spaces](https://www.deep-ml.com/problems/600) | hard | 2026-09-15 | [solution](problems/0600-kanerva-coding-for-high-dimensional-spaces) |
+| [Laplacian Positional Encodings](https://www.deep-ml.com/problems/1485) | hard | 2026-11-30 | [solution](problems/1485-laplacian-positional-encodings) |
 | [Least-Squares Temporal Difference (LSTD) for Policy Evaluation](https://www.deep-ml.com/problems/536) | hard | 2026-09-11 | [solution](problems/0536-least-squares-temporal-difference-lstd-for-policy-evaluation) |
 | [Lightning Indexer Sparse Attention Selection](https://www.deep-ml.com/problems/736) | hard | 2026-09-17 | [solution](problems/0736-lightning-indexer-sparse-attention-selection) |
 | [Linear Covariance Shrinkage](https://www.deep-ml.com/problems/1355) | hard | 2026-11-14 | [solution](problems/1355-linear-covariance-shrinkage) |
@@ -217,6 +219,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [R-Learning for Average Reward](https://www.deep-ml.com/problems/540) | hard | 2026-09-11 | [solution](problems/0540-r-learning-for-average-reward) |
 | [Rainbow DQN Implementation](https://www.deep-ml.com/problems/593) | hard | 2026-09-13 | [solution](problems/0593-rainbow-dqn-implementation) |
 | [Rangeify: Push an Output Index Back Through Movement Ops](https://www.deep-ml.com/problems/1516) | hard | 2026-10-05 | [solution](problems/1516-rangeify-push-an-output-index-back-through-movement-ops) |
+| [Ratio Metrics: Delta-Method Variance and the Unit of Analysis](https://www.deep-ml.com/problems/1454) | hard | 2026-11-30 | [solution](problems/1454-ratio-metrics-delta-method-variance-and-the-unit-of-analysis) |
 | [REINFORCE with Baseline: Episode Update](https://www.deep-ml.com/problems/481) | hard | 2026-09-11 | [solution](problems/0481-reinforce-with-baseline-episode-update) |
 | [REINFORCE with Value Baseline](https://www.deep-ml.com/problems/552) | hard | 2026-09-11 | [solution](problems/0552-reinforce-with-value-baseline) |
 | [Residual Gradient Algorithm for Value Function Approximation](https://www.deep-ml.com/problems/577) | hard | 2026-09-11 | [solution](problems/0577-residual-gradient-algorithm-for-value-function-approximation) |
@@ -258,6 +261,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Train Logistic Regression with Gradient Descent](https://www.deep-ml.com/problems/106) | hard | 2026-09-06 | [solution](problems/0106-train-logistic-regression-with-gradient-descent) |
 | [Train Softmax Regression with Gradient Descent](https://www.deep-ml.com/problems/105) | hard | 2026-09-06 | [solution](problems/0105-train-softmax-regression-with-gradient-descent) |
 | [Training a Rectified Flow Diffusion Model](https://www.deep-ml.com/problems/500) | hard | 2026-09-11 | [solution](problems/0500-training-a-rectified-flow-diffusion-model) |
+| [TransE: Knowledge Graph Embeddings with a Margin Loss](https://www.deep-ml.com/problems/1486) | hard | 2026-11-30 | [solution](problems/1486-transe-knowledge-graph-embeddings-with-a-margin-loss) |
 | [Transformer Policy for Behavioral Cloning from Latent Actions](https://www.deep-ml.com/problems/727) | hard | 2026-09-17 | [solution](problems/0727-transformer-policy-for-behavioral-cloning-from-latent-actions) |
 | [Tree Speculative Verification](https://www.deep-ml.com/problems/1304) | hard | 2026-10-04 | [solution](problems/1304-tree-speculative-verification) |
 | [Triton: Block Matrix Multiplication](https://www.deep-ml.com/problems/975) | hard | 2026-09-19 | [solution](problems/0975-triton-block-matrix-multiplication) |
