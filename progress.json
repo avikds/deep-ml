@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:45:59.219Z",
+  "generated_at": "2026-12-04T18:46:03.640Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -4811,6 +4811,19 @@
       "last_pushed_at": "2026-12-01T17:06:04.472Z",
       "language": "python",
       "lines": 27
+    },
+    "problem:1513": {
+      "kind": "problem",
+      "id": "1513",
+      "title": "Floor-Division and Modulo Folding for Index Math",
+      "difficulty": "hard",
+      "category": "Compilers",
+      "url": "https://www.deep-ml.com/problems/1513",
+      "path": "problems/1513-floor-division-and-modulo-folding-for-index-math",
+      "first_solved_at": "2026-12-04T18:45:13.341Z",
+      "last_pushed_at": "2026-12-04T18:45:13.341Z",
+      "language": "python",
+      "lines": 100
     }
   }
 }
