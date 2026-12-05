@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T18:46:03.640Z",
+  "generated_at": "2026-12-05T07:39:16.004Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -4824,6 +4824,19 @@
       "last_pushed_at": "2026-12-04T18:45:13.341Z",
       "language": "python",
       "lines": 100
+    },
+    "problem:1537": {
+      "kind": "problem",
+      "id": "1537",
+      "title": "Batch-Invariant Decode Attention",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1537",
+      "path": "problems/1537-batch-invariant-decode-attention",
+      "first_solved_at": "2026-12-05T07:38:42.394Z",
+      "last_pushed_at": "2026-12-05T07:38:42.394Z",
+      "language": "python",
+      "lines": 155
     }
   }
 }

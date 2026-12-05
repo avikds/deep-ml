@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**376** solved · 267 problems · 77 labs · 32 math · 0 intuition
+**377** solved · 268 problems · 77 labs · 32 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -91,6 +91,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Asynchronous Advantage Actor-Critic (A3C)](https://www.deep-ml.com/problems/594) | hard | 2026-09-13 | [solution](problems/0594-asynchronous-advantage-actor-critic-a3c) |
 | [Asynchronous PPO Training Pipeline](https://www.deep-ml.com/problems/664) | hard | 2026-09-16 | [solution](problems/0664-asynchronous-ppo-training-pipeline) |
 | [Backgammon with TD Learning](https://www.deep-ml.com/problems/579) | hard | 2026-09-11 | [solution](problems/0579-backgammon-with-td-learning) |
+| [Batch-Invariant Decode Attention](https://www.deep-ml.com/problems/1537) | hard | 2026-12-05 | [solution](problems/1537-batch-invariant-decode-attention) |
 | [Beam Search with Memory-Efficient Block Sharing](https://www.deep-ml.com/problems/496) | hard | 2026-09-11 | [solution](problems/0496-beam-search-with-memory-efficient-block-sharing) |
 | [Bellman Error Minimization with Linear Function Approximation](https://www.deep-ml.com/problems/649) | hard | 2026-09-16 | [solution](problems/0649-bellman-error-minimization-with-linear-function-approximation) |
 | [Bitonic Sort](https://www.deep-ml.com/problems/1319) | hard | 2026-10-12 | [solution](problems/1319-bitonic-sort) |
