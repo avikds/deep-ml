@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:39:16.004Z",
+  "generated_at": "2026-12-12T18:06:34.223Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -4837,6 +4837,32 @@
       "last_pushed_at": "2026-12-05T07:38:42.394Z",
       "language": "python",
       "lines": 155
+    },
+    "problem:1538": {
+      "kind": "problem",
+      "id": "1538",
+      "title": "Two-Stage Context Parallelism for Compressed KV",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1538",
+      "path": "problems/1538-two-stage-context-parallelism-for-compressed-kv",
+      "first_solved_at": "2026-12-12T18:03:15.393Z",
+      "last_pushed_at": "2026-12-12T18:03:15.393Z",
+      "language": "python",
+      "lines": 118
+    },
+    "problem:1548": {
+      "kind": "problem",
+      "id": "1548",
+      "title": "Codeforces Elo Estimation from Sampled Submissions",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1548",
+      "path": "problems/1548-codeforces-elo-estimation-from-sampled-submissions",
+      "first_solved_at": "2026-12-12T18:04:57.564Z",
+      "last_pushed_at": "2026-12-12T18:04:57.564Z",
+      "language": "python",
+      "lines": 74
     }
   }
 }

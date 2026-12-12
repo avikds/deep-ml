@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**377** solved · 268 problems · 77 labs · 32 math · 0 intuition
+**379** solved · 270 problems · 77 labs · 32 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -102,6 +102,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Causal and Padding Masks with scaled_dot_product_attention](https://www.deep-ml.com/problems/1346) | hard | 2026-11-05 | [solution](problems/1346-causal-and-padding-masks-with-scaled-dot-product-attention) |
 | [Certainty-Equivalence in TD Learning](https://www.deep-ml.com/problems/516) | hard | 2026-09-11 | [solution](problems/0516-certainty-equivalence-in-td-learning) |
 | [Chebyshev Spectral Graph Filters](https://www.deep-ml.com/problems/1484) | hard | 2026-11-30 | [solution](problems/1484-chebyshev-spectral-graph-filters) |
+| [Codeforces Elo Estimation from Sampled Submissions](https://www.deep-ml.com/problems/1548) | hard | 2026-12-12 | [solution](problems/1548-codeforces-elo-estimation-from-sampled-submissions) |
 | [Coefficient Standard Errors, t-Statistics and p-Values](https://www.deep-ml.com/problems/1360) | hard | 2026-11-14 | [solution](problems/1360-coefficient-standard-errors-t-statistics-and-p-values) |
 | [Cohort Retention: First Login and Consecutive-Day Logins](https://www.deep-ml.com/problems/1119) | hard | 2026-09-25 | [solution](problems/1119-cohort-retention-first-login-and-consecutive-day-logins) |
 | [Combine Correlated Alphas into Robust Weights](https://www.deep-ml.com/problems/1356) | hard | 2026-11-14 | [solution](problems/1356-combine-correlated-alphas-into-robust-weights) |
@@ -272,6 +273,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [True Online TD(λ) with Linear Function Approximation](https://www.deep-ml.com/problems/561) | hard | 2026-09-11 | [solution](problems/0561-true-online-td-with-linear-function-approximation) |
 | [Trust Region Policy Optimization (TRPO)](https://www.deep-ml.com/problems/595) | hard | 2026-09-15 | [solution](problems/0595-trust-region-policy-optimization-trpo) |
 | [Two-Sample T-Test Implementation](https://www.deep-ml.com/problems/211) | hard | 2026-09-06 | [solution](problems/0211-two-sample-t-test-implementation) |
+| [Two-Stage Context Parallelism for Compressed KV](https://www.deep-ml.com/problems/1538) | hard | 2026-12-12 | [solution](problems/1538-two-stage-context-parallelism-for-compressed-kv) |
 | [Unsupervised Latent Action Discovery](https://www.deep-ml.com/problems/701) | hard | 2026-09-17 | [solution](problems/0701-unsupervised-latent-action-discovery) |
 | [Value Functions for Options](https://www.deep-ml.com/problems/588) | hard | 2026-09-13 | [solution](problems/0588-value-functions-for-options) |
 | [Variance Reduction in TD Learning via Truncated Importance Sampling](https://www.deep-ml.com/problems/650) | hard | 2026-09-16 | [solution](problems/0650-variance-reduction-in-td-learning-via-truncated-importance-sampling) |
