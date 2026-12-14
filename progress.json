@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T18:06:34.223Z",
+  "generated_at": "2026-12-14T04:44:50.715Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -4863,6 +4863,19 @@
       "last_pushed_at": "2026-12-12T18:04:57.564Z",
       "language": "python",
       "lines": 74
+    },
+    "problem:1423": {
+      "kind": "problem",
+      "id": "1423",
+      "title": "Cox Proportional Hazards: Partial Likelihood, Gradient and Fit",
+      "difficulty": "hard",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/problems/1423",
+      "path": "problems/1423-cox-proportional-hazards-partial-likelihood-gradient-and-fit",
+      "first_solved_at": "2026-12-14T04:44:05.408Z",
+      "last_pushed_at": "2026-12-14T04:44:05.408Z",
+      "language": "python",
+      "lines": 66
     }
   }
 }
