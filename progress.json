@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T06:06:41.334Z",
+  "generated_at": "2026-12-26T05:33:56.769Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -4915,6 +4915,19 @@
       "last_pushed_at": "2026-12-22T06:05:58.344Z",
       "language": "python",
       "lines": 95
+    },
+    "problem:1566": {
+      "kind": "problem",
+      "id": "1566",
+      "title": "Heun Sampler and NFE Accounting for Diffusion ODEs",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1566",
+      "path": "problems/1566-heun-sampler-and-nfe-accounting-for-diffusion-odes",
+      "first_solved_at": "2026-12-26T05:33:17.357Z",
+      "last_pushed_at": "2026-12-26T05:33:17.357Z",
+      "language": "python",
+      "lines": 99
     }
   }
 }
