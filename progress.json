@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T05:33:56.769Z",
+  "generated_at": "2026-12-27T16:50:34.553Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -4928,6 +4928,19 @@
       "last_pushed_at": "2026-12-26T05:33:17.357Z",
       "language": "python",
       "lines": 99
+    },
+    "problem:1606": {
+      "kind": "problem",
+      "id": "1606",
+      "title": "Approximate Nearest-Neighbour Search: Inverted File Index with Product Quantization (IVF-PQ)",
+      "difficulty": "hard",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/1606",
+      "path": "problems/1606-approximate-nearest-neighbour-search-inverted-file-index-with-product-quantization-ivf-pq",
+      "first_solved_at": "2026-12-27T16:50:00.706Z",
+      "last_pushed_at": "2026-12-27T16:50:00.706Z",
+      "language": "python",
+      "lines": 150
     }
   }
 }
