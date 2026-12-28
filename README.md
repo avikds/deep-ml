@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**385** solved · 276 problems · 77 labs · 32 math · 0 intuition
+**386** solved · 277 problems · 77 labs · 32 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -232,6 +232,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [REINFORCE with Baseline: Episode Update](https://www.deep-ml.com/problems/481) | hard | 2026-09-11 | [solution](problems/0481-reinforce-with-baseline-episode-update) |
 | [REINFORCE with Value Baseline](https://www.deep-ml.com/problems/552) | hard | 2026-09-11 | [solution](problems/0552-reinforce-with-value-baseline) |
 | [Residual Gradient Algorithm for Value Function Approximation](https://www.deep-ml.com/problems/577) | hard | 2026-09-11 | [solution](problems/0577-residual-gradient-algorithm-for-value-function-approximation) |
+| [Residual-Stream Decomposition in an Attention-Only Transformer](https://www.deep-ml.com/problems/1611) | hard | 2026-12-28 | [solution](problems/1611-residual-stream-decomposition-in-an-attention-only-transformer) |
 | [Retrace(λ) Implementation](https://www.deep-ml.com/problems/582) | hard | 2026-09-13 | [solution](problems/0582-retrace-implementation) |
 | [Reverse-Mode Autodiff over a Tiny Graph IR](https://www.deep-ml.com/problems/1528) | hard | 2026-10-05 | [solution](problems/1528-reverse-mode-autodiff-over-a-tiny-graph-ir) |
 | [Reverse-SDE and Probability-Flow ODE Samplers](https://www.deep-ml.com/problems/1559) | hard | 2026-12-18 | [solution](problems/1559-reverse-sde-and-probability-flow-ode-samplers) |

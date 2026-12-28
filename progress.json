@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T16:50:34.553Z",
+  "generated_at": "2026-12-28T07:16:35.274Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -4941,6 +4941,19 @@
       "last_pushed_at": "2026-12-27T16:50:00.706Z",
       "language": "python",
       "lines": 150
+    },
+    "problem:1611": {
+      "kind": "problem",
+      "id": "1611",
+      "title": "Residual-Stream Decomposition in an Attention-Only Transformer",
+      "difficulty": "hard",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1611",
+      "path": "problems/1611-residual-stream-decomposition-in-an-attention-only-transformer",
+      "first_solved_at": "2026-12-28T07:16:35.146Z",
+      "last_pushed_at": "2026-12-28T07:16:35.146Z",
+      "language": "python",
+      "lines": 73
     }
   }
 }
