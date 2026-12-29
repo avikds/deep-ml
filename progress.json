@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:16:35.274Z",
+  "generated_at": "2026-12-29T05:00:22.051Z",
   "items": {
     "problem:1": {
       "kind": "problem",
@@ -4954,6 +4954,19 @@
       "last_pushed_at": "2026-12-28T07:16:35.146Z",
       "language": "python",
       "lines": 73
+    },
+    "lab:47731b22-57eb-4f40-85a0-424714386269": {
+      "kind": "lab",
+      "id": "47731b22-57eb-4f40-85a0-424714386269",
+      "title": "Best Mutual Information Estimator",
+      "difficulty": "hard",
+      "category": "Statistics",
+      "url": "https://www.deep-ml.com/labs/47731b22-57eb-4f40-85a0-424714386269",
+      "path": "labs/47731b22-57eb-4f40-85a0-424714386269-best-mutual-information-estimator",
+      "first_solved_at": "2026-12-29T05:00:22.168Z",
+      "last_pushed_at": "2026-12-29T05:00:22.168Z",
+      "language": "python",
+      "lines": 162
     }
   }
 }
